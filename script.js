@@ -12,3 +12,16 @@ function handleText(event) {
         box.textContent = event.target.value;
     }
 }
+
+checkbox.addEventListener("change", function () {
+    box.style.backgroundColor =
+        document.getElementById("color").value;
+});
+
+for (const textfield of textfields) {
+    textfield.addEventListener("input", handleText);
+}
+
+button.addEventListener("click", function () {
+    box.remove();
+});
